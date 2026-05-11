@@ -1,0 +1,25 @@
+{
+  "name": "codex-claude-local-workflow",
+  "baseBranch": "main",
+  "paths": {
+    "task": ".ai/task.md",
+    "plan": ".ai/plan.md",
+    "review": ".ai/review.md",
+    "finalReview": ".ai/final-review.md",
+    "logsDir": ".ai/logs",
+    "promptsDir": ".ai/prompts"
+  },
+  "commands": {
+    "checks": [
+      "npm run lint --if-present",
+      "npm run typecheck --if-present",
+      "npm test --if-present",
+      "npm run build --if-present"
+    ]
+  },
+  "policy": {
+    "codexSandbox": "read-only",
+    "autoFixBlockingIssues": false,
+    "autoCommit": false
+  }
+}
