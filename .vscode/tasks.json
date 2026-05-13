@@ -1,0 +1,101 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AI Workflow: Full",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "Full"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI Workflow: Plan Only",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "Plan"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI Workflow: Review Only",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "Review"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI Workflow: Fix Blocking Issues",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "Fix"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI Workflow: Final Review",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "FinalReview"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "AI Workflow: Full With Fix",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/ai-workflow.ps1",
+        "-Stage",
+        "FullWithFix"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

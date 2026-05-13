@@ -21,5 +21,11 @@
     "codexSandbox": "read-only",
     "autoFixBlockingIssues": false,
     "autoCommit": false
+  },
+  "claude": {
+    "checkIntervalSeconds": 30,
+    "idleTimeoutSeconds": 900,
+    "totalTimeoutSeconds": 7200,
+    "maxAttempts": 3
   }
 }
